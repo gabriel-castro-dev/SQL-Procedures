@@ -1,15 +1,3 @@
-use classicmodels;
-
-select * from payments;
-
-start transaction;
-
-delete from payments;
-
-update Customers set city = 'Belo Horizonte';
-
-rollback;
-
 -- Atividade Avaliativa 3
 
 select * FROM customers; -- Int
